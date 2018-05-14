@@ -17,13 +17,13 @@
 
 #### Objective
 [explain the goal of the app]
-
+This app is intended to amuse its users by allowing them to have a glimpse of the history of the day when they were conceived
 #### Audience
 [who is this app targeting?]
-
+Anyone who desires amusement, also my teacher who is grading it.
 #### Experience
 [how will your users interact with this app?]
-
+Users will input their birthdays and receive information about what occurred 9 months prior to that date in history
 [Back to top ^](#)
 
 ---
@@ -32,7 +32,8 @@
 
 #### Screens
 * [list the different screens used in the app]
-
+Home Screen (for input of birth day information)
+Data Display Screen (where the data on what occurred on the day nine months prior)
 #### External services
 * [list which APIs or external services will your app use?]
 
@@ -62,7 +63,7 @@ _planning your app_
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 #### Week 3
-_working out the bugs_ 
+_working out the bugs_
 * [goals for the week]
 
 [Back to top ^](#)

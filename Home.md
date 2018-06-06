@@ -16,14 +16,13 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+
 This app is intended to amuse its users by allowing them to have a glimpse of the history of the day when they were conceived
 #### Audience
-[who is this app targeting?]
 Anyone who desires amusement, also my teacher who is grading it.
 #### Experience
-[how will your users interact with this app?]
-Users will input their birthdays and receive information about what occurred 9 months prior to that date in history
+
+Users will input their birthdays and receive information about what occurred on that date in history
 [Back to top ^](#)
 
 ---
@@ -31,19 +30,19 @@ Users will input their birthdays and receive information about what occurred 9 m
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* 
 Home Screen (for input of birth day information)
-Data Display Screen (where the data on what occurred on the day nine months prior)
+Data Display Screen (where the data on what occurred on the day will be displayed)
 #### External services
-* [list which APIs or external services will your app use?]
-
+* Data taken from http://history.muffinlabs.com/#license
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * 2 main view
 * View Controllers
-  * [list all view controllers you will need]
+  * View Controller
+  * Second View Controller
 * Other Classes
-  * [list any other classes you will need]
+  * SecondViewController
 
 #### Data models
 * [list all Firebase data models your app will need]
@@ -57,13 +56,12 @@ Data Display Screen (where the data on what occurred on the day nine months prio
 
 #### Week 1
 _planning your app_
-* [goals for the week]
-
+* Get API Working and extract Data from it 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Have all data able to be stored in second view controller and displayed
 #### Week 3
 _working out the bugs_
-* [goals for the week]
+* Assign constraints and create visual layout of the app
 
 [Back to top ^](#)
